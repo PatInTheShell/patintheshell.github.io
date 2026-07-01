@@ -1,14 +1,15 @@
 // ================================
-// pfetzer.dev — Shared Components
+// ZENOFLUX.DEV — Shared Components
 // ================================
 // Edit these once, and every page that includes this file updates.
 
 function renderHeader() {
   return `
-    <h1>pfetzer.dev</h1>
+    <h1>PFetzer.dev</h1>
     <img src="/construction.gif">
     <p></p>
-    <marquee scrollamount="5" class="banner">Privacy is a Fundamental Human Right. Learn more at <a href="https://deflock.org">deflock.org</a></marquee>
+    <marquee scrollamount="5" class="banner">Be sure to check back often! The site is always
+    undergoing updates.</marquee>
   `;
 }
 
@@ -24,7 +25,7 @@ function renderNav() {
 function renderSidebar() {
   return `
     <img src="/me.jpg" class="profile">
-    <img src="/zenoflux.gif" class="profile">
+    <img src="/pat.gif" class="profile">
 
     <div class="box">
       <h3>About Me</h3>
@@ -46,7 +47,7 @@ function renderSidebar() {
 }
 
 function renderFooter() {
-  return `<p>made with love by pat <3</p>`;
+  return `<p>made with love by zenoflux</p>`;
 }
 
 // Auto-injects each component into its placeholder on page load.

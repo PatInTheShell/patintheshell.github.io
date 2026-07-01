@@ -14,19 +14,21 @@
 
 const projects = [
   {
-    title: "Building a Homelab From Spare Parts",
-    date: "2026-06-15",
+    title: "Building a Honeypot with Cowrie",
+    date: "2026-07-01",
     tags: ["homelab", "hardware"],
-    excerpt: "How I turned three dead office PCs and a questionable amount of zip ties into a functioning lab.",
+    excerpt: "Coming soon.",
+    link: "#",
+    thumb: ""
+  },
+
+    {
+    title: "Replacing my ISP Router with OPNSense",
+    date: "2026-07-01",
+    tags: ["homelab", "hardware"],
+    excerpt: "Coming soon.",
     link: "projects/homelab-spare-parts.html",
     thumb: ""
   },
-  {
-    title: "Self-Hosting My Own DNS Blackhole",
-    date: "2026-05-02",
-    tags: ["networking", "privacy"],
-    excerpt: "Pi-hole, unbound, and a lot of trial and error to stop my smart TV from phoning home.",
-    link: "projects/dns-blackhole.html",
-    thumb: ""
-  }
+  
 ];
