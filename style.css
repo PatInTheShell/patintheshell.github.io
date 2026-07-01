@@ -1,50 +1,64 @@
 /* ==========================================================
-   ZENOFLUX.DEV — Gruvbox Theme
-   ==========================================================
-   Palette:
-     #8ec07c  aqua/green  — headers, primary accent
-     #458588  blue        — links, secondary accent
-     #d79921  yellow      — hover states, highlights
-     #cc241d  red         — banner, warnings
-     #3c3836  dark bg     — boxes, cards
-     #1d2021  darker bg   — page background (added neutral)
-     #ebdbb2  cream text  — body text (added neutral)
+   Portfolio Theme — Clean Gruvbox-Inspired
    ========================================================== */
+
+:root {
+  --bg: #111318;
+  --page: #181b22;
+  --panel: #20242d;
+  --panel-soft: #252a34;
+
+  --text: #e6dcc6;
+  --muted: #a89984;
+
+  --accent: #8ec07c;
+  --accent-2: #83a598;
+  --accent-3: #d79921;
+
+  --border: #3f4654;
+  --border-bright: #8ec07c;
+
+  --danger: #cc241d;
+}
 
 body {
   margin: 0;
   font-family: "Share Tech Mono", "Courier New", monospace;
-  background: #1d2021;
-  color: #ebdbb2;
+  background:
+    radial-gradient(circle at top, rgba(142, 192, 124, 0.08), transparent 35%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.6;
 }
 
 ::selection {
-  background: #d79921;
-  color: #1d2021;
+  background: var(--accent-3);
+  color: var(--bg);
 }
 
 /* PAGE WRAPPER */
 .page {
   width: min(900px, 95vw);
-  margin: 20px auto;
-  border: 3px ridge #8ec07c;
-  background: #282828;
-  box-shadow: 0 0 6px rgba(142, 192, 124, 0.35);
+  margin: 28px auto;
+  border: 1px solid var(--border);
+  background: var(--page);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
 }
 
 /* HEADER */
 .header {
   text-align: center;
-  padding: 20px;
-  background: #3c3836;
-  border-bottom: 2px dashed #8ec07c;
+  padding: 26px 20px;
+  background: linear-gradient(180deg, #20242d, #181b22);
+  border-bottom: 1px solid var(--border);
 }
 
 .header h1 {
   font-family: "VT323", "Courier New", monospace;
   letter-spacing: 2px;
-  font-size: clamp(28px, 5vw, 46px);
-  color: #8ec07c;
+  font-size: clamp(32px, 5vw, 52px);
+  color: var(--accent);
+  margin: 10px 0;
 }
 
 /* NAV */
@@ -52,23 +66,23 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  padding: 10px;
-  background: #282828;
-  border-bottom: 2px dashed #8ec07c;
+  gap: 10px;
+  padding: 12px;
+  background: #151820;
+  border-bottom: 1px solid var(--border);
 }
 
 .nav a {
-  color: #458588;
+  color: var(--accent-2);
   text-decoration: none;
   font-size: 14px;
-  padding: 2px 6px;
+  padding: 5px 9px;
+  border-radius: 5px;
 }
 
 .nav a:hover {
-  color: #1d2021;
-  background-color: #d79921;
-  border-radius: 4px;
+  color: var(--bg);
+  background-color: var(--accent);
 }
 
 /* CONTAINER */
@@ -80,102 +94,113 @@ body {
 /* SIDEBAR */
 .sidebar {
   width: 250px;
-  padding: 10px;
-  border-right: 2px dashed #8ec07c;
+  padding: 12px;
+  border-right: 1px solid var(--border);
   flex-shrink: 0;
 }
 
 .profile {
   width: 100%;
-  border: 2px solid #458588;
-  margin-bottom: 10px;
-  filter: grayscale(10%) contrast(105%);
+  border: 1px solid var(--border);
+  margin-bottom: 12px;
+  filter: grayscale(5%) contrast(105%);
 }
 
 .box {
-  border: 2px groove #458588;
-  margin-bottom: 10px;
-  padding: 10px;
-  background: #3c3836;
+  border: 1px solid var(--border);
+  margin-bottom: 12px;
+  padding: 12px;
+  background: var(--panel);
 }
 
 .box h3 {
   margin-top: 0;
-  color: #8ec07c;
+  color: var(--accent);
   font-size: 16px;
-  border-bottom: 1px dashed #458588;
+  border-bottom: 1px solid var(--border);
   padding-bottom: 6px;
 }
 
 /* MAIN */
 .main {
   flex: 1;
-  padding: 15px;
+  padding: 16px;
   min-width: 0;
 }
 
 .post {
-  border: 2px groove #458588;
-  padding: 12px;
-  margin-bottom: 15px;
-  background: #3c3836;
+  border: 1px solid var(--border);
+  padding: 14px;
+  margin-bottom: 16px;
+  background: var(--panel);
+}
+
+.post:hover {
+  border-color: rgba(142, 192, 124, 0.55);
 }
 
 .post h1,
 .post h2 {
   font-family: "VT323", "Courier New", monospace;
   letter-spacing: 1px;
-  color: #8ec07c;
+  color: var(--accent);
+  margin-top: 0;
 }
 
 .post a {
-  color: #458588;
+  color: var(--accent-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .post a:hover {
-  color: #1d2021;
-  background-color: #d79921;
+  color: var(--accent-3);
+  background-color: transparent;
 }
 
 /* PROJECT LIST CARDS (projects.html) */
 .project-card {
-  transition: box-shadow 0.15s ease;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .project-card:hover {
-  box-shadow: 0 0 6px rgba(142, 192, 124, 0.4);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
 }
 
 .project-thumb {
   width: 100%;
   max-width: 100%;
   height: auto;
-  border: 2px solid #458588;
+  border: 1px solid var(--border);
   margin-bottom: 10px;
 }
 
 .project-meta {
   font-size: 13px;
-  color: #d79921;
+  color: var(--muted);
 }
 
 .tag {
   display: inline-block;
-  border: 1px solid #458588;
-  border-radius: 3px;
-  padding: 1px 6px;
+  border: 1px solid rgba(131, 165, 152, 0.55);
+  border-radius: 999px;
+  padding: 2px 8px;
   font-size: 11px;
-  color: #458588;
+  color: var(--accent-2);
   margin-right: 4px;
+  margin-bottom: 4px;
+  background: rgba(131, 165, 152, 0.08);
 }
 
 /* FOOTER */
 .footer {
   text-align: center;
   font-size: 12px;
-  padding: 10px;
-  border-top: 2px dotted #8ec07c;
-  color: #ebdbb2;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
 }
 
 /* INPUTS */
@@ -183,15 +208,43 @@ input {
   display: block;
   width: 100%;
   margin: 5px 0;
-  padding: 6px;
-  background: #1d2021;
-  border: 1px solid #458588;
-  color: #ebdbb2;
+  padding: 8px;
+  background: #111318;
+  border: 1px solid var(--border);
+  color: var(--text);
   font-family: "Share Tech Mono", "Courier New", monospace;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* BANNER */
+.banner {
+  background: rgba(204, 36, 29, 0.85);
+  color: #fff3d5;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 4px 0;
+}
+
+.banner a {
+  color: #fff3d5;
+  text-decoration: underline;
+}
+
+/* HEADER IMAGE */
+.responsive-header-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
 
 /* =========================
-   📱 RESPONSIVE MODE
+   RESPONSIVE MODE
 ========================= */
 @media (max-width: 768px) {
 
@@ -200,9 +253,9 @@ input {
   }
 
   .sidebar {
-    width: 100%;
+    width: auto;
     border-right: none;
-    border-bottom: 2px dashed #8ec07c;
+    border-bottom: 1px solid var(--border);
   }
 
   .nav {
@@ -222,36 +275,17 @@ input {
   }
 }
 
-.banner {
-  background: #cc241d;
-  color: #ebdbb2;
-  border-top: 1px dashed #8ec07c;
-  border-bottom: 1px dashed #8ec07c;
-}
-
-.banner a {
-  color: #ebdbb2;
-  text-decoration: underline;
-}
-
-/* tiny screens (phones) */
+/* tiny screens */
 @media (max-width: 420px) {
   .header {
-    padding: 12px;
+    padding: 14px;
   }
 
   .post {
-    padding: 10px;
+    padding: 12px;
   }
 
   .box {
     font-size: 14px;
   }
-}
-
-.responsive-header-img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
 }
