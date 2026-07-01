@@ -6,8 +6,8 @@
 function renderHeader() {
   return `
     <h1>PFetzer.dev</h1>
-    <img src="/construction.gif">
-    <p></p>
+    
+    
     <marquee scrollamount="5" class="banner">Be sure to check back often! The site is always
     undergoing updates.</marquee>
   `;
@@ -47,7 +47,7 @@ function renderSidebar() {
 }
 
 function renderFooter() {
-  return `<p>made with love by zenoflux</p>`;
+  return `<p>made with love by pat</p>`;
 }
 
 // Auto-injects each component into its placeholder on page load.

@@ -27,7 +27,7 @@ const projects = [
     date: "2026-07-01",
     tags: ["homelab", "hardware"],
     excerpt: "Coming soon.",
-    link: "projects/homelab-spare-parts.html",
+    link: "#",
     thumb: ""
   },
   
