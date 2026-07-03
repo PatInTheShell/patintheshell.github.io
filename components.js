@@ -1,11 +1,9 @@
-// ================================
-// ZENOFLUX.DEV — Shared Components
-// ================================
+
 // Edit these once, and every page that includes this file updates.
 
 function renderHeader() {
   return `
-    <h1>PFetzer.dev</h1>
+    <h1>PatInTheShell</h1>
     
     
     <marquee scrollamount="5" class="banner">Be sure to check back often! The site is always
